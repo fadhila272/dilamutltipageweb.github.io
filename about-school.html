@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #081260;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    nav {
+      background-color: #99b4d4;
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 20px;
+      padding: 8px 15px;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #041278;
+    }
+
+    section {
+      background-color: white;
+      margin: 30px auto;
+      padding: 30px;
+      max-width: 900px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      color: #001380;
+      border-bottom: 2px solid #d1e7dd;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+    }
+
+    p, li {
+      line-height: 1.8;
+      color: #333;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+    .profile-img {
+      width: 150px;
+      border-radius: 50%;
+      display: block;
+      margin: 20px auto;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input, textarea {
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    button {
+      background-color: #3aa36b;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background-color: #338e5c;
+    }
+.card-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  padding: 15px;
+  width: 300px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  color: #333;
+  margin: 10px 0;
+}
+
+.card p {
+  font-size: 14px;
+  color: #555;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 10px;
+  background-color: #1cc88a;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.card a:hover {
+  background-color: #17a673;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #e2e2e2;
+      font-size: 14px;
+      color: #444;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+   <header id="home">
+    <h1>Selamat Datang di Web Saya</h1>
+  </header>
+
+<nav>
+    <a href="home.html">Home</a>
+    <a href="about-me.html">About Me</a>
+    <a href="about-school.html">About My School</a>
+    <a href="tutorial.html">Tutorial</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <section id="about-school">
+   <h2>About My School</h2>
+    <p>Saya bersekolah di <strong>SMKN 6 Tangerang Selatan</strong>, yang terletak di <strong>Jalan Magnolia VI No.6, Jelupang, Kecamatan Serpong Utara</strong>.</p>
+
+    <p>Saya memilih sekolah ini karena banyak yang merekomendasikan, dan juga karena <strong>lokasinya dekat dari rumah saya</strong>, jadi praktis dan nyaman.</p>
+
+    <p>Di sekolah saya terdapat beberapa jurusan menarik:</p>
+    <ul>
+      <li><strong>RPL</strong> – Rekayasa Perangkat Lunak</li>
+      <li><strong>TKJ</strong> – Teknik Komputer dan Jaringan</li>
+      <li><strong>BC</strong> – Broadcasting</li>
+    </ul>
+
+    <p>Saya ikut ekstrakurikuler <strong>bela diri</strong> dan <strong>padus</strong>.</p>
+
+    <p>Kegiatan rutin di sekolah:</p>
+    <ul>
+      <li><strong>Senin</strong>: Upacara</li>
+      <li><strong>Selasa</strong>: Taruna/Pjbl</li>
+      <li><strong>Rabu</strong>: literasi/Pramuka</li>
+      <li><strong>Kamis</strong>: Senam/Bersih bersih</li>
+      <li><strong>Jumat</strong>: Religi</li>
+    </ul>
+
+    <p>Sekolah juga sering mengadakan lomba dan kegiatan sosial yang menyenangkan.</p>
+    <p><strong>Harapan saya</strong>, semoga SMKN 6 Tangerang Selatan terus berkembang dan menghasilkan siswa-siswi berprestasi.</p>
+  </section>
+
+      <section id="projects">
+      <h2>My Projects</h2>
+      <div class="card-container">
+        <div class="card">
+          <h3>🎥 Proyek Video IPAS – Interaksi Antarruang
+
+</h3>
+          <p>Proyek IPAS kali ini mengangkat tema interaksi antarruang, dan kami diminta untuk mewawancarai perusahaan yang berkaitan dengan jurusan kami, yaitu Rekayasa Perangkat Lunak (RPL). Kelompokku mendapat kesempatan untuk mewawancarai salah satu perusahaan robotik yang sudah cukup dikenal.
+
+dalam wawancara, kami menggali bagaimana perusahaan tersebut beroperasi, mulai dari proses riset dan pengembangan, produksi, hingga distribusi produk robotik ke berbagai daerah. proyek ini membuka wawasan kami tentang bagaimana ruang satu dan lainnya bisa saling terhubung melalui teknologi, serta bagaimana peran IT di dunia nyata.
+
+lewat proyek ini, aku belajar banyak hal baru yang nggak cuma berkaitan sama pelajaran, tapi juga nyambung ke dunia kerja terutama bidang teknologi.</p>
+          <a href="https://youtu.be/tPBYLnrgP5c?si=xAY29ODTL1SBaUdY" target="_blank">Watch Video</a>
+        </div>
+       <div class="card">
+          <h3>Projek Membatik – Mata Pelajaran BK
+
+</h3>
+          <p>Dalam proyek BK ini, aku dan teman-teman diminta untuk membuat batik khas daerah banten, dan kelompokku memilih batik banten "kawangan"sebagai tema utama. prosesnya dimulai dari mencari tahu sejarah dan filosofi motif batik Banten, lalu membuat desain pola sendiri, menjiplaknya ke kain, dan mewarnainya. Selain belajar teknik dasar membatik, aku juga jadi lebih paham soal nilai budaya dan kearifan lokal yang ada banten dan juga di balik setiap motif batik. proyek ini seru dan menantang karena nggak cuma soal seni, tapi juga soal kesabaran dan ketelitian. hasil akhirnya kami pajang sebagai bentuk apresiasi terhadap budaya daerah sendiri.
+.</p>
+          <a href=https://www.instagram.com/reel/DC6uyTwPvtwEAL14lBwd-e8qukIcPx_tIKmU7c0/?igsh=NTRoNjk1Mm81ZXY4>Watch Video</a>
+        </div> 
+         <div class="card">
+          <h3>IPAS Project: Membuat Power Dengan Energi Panel Surya</h3>
+          <p>dalam proyek ini, kami membuat power bank yang menggunakan energi panel surya sebagai sumber listriknya. kami belajar cara mengubah energi matahari menjadi listrik dan menyimpannya untuk mengisi baterai perangkat.
+proyek ini menambah pemahaman tentang energi terbarukan dan melatih keterampilan praktis kami.</p>
+          <a href=https://www.instagram.com/reel/DOGIuZYE9U_/?igsh=NTc4MTIwNjQ2YQ==>Watch Video</a>
+        </div> 
+      </div>
+    </section>
+  <footer>
+    &copy; 2025 Fadhila Zahrani. All rights reserved.
+  </footer>
+</body>
+</html>

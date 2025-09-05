@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Tutorial QR Code</title>
+
+<style>
+   body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #081260;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    nav {
+      background-color: #99b4d4;
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 20px;
+      padding: 8px 15px;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #041278;
+    }
+
+    section {
+      background-color: white;
+      margin: 30px auto;
+      padding: 30px;
+      max-width: 900px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      color: #001380;
+      border-bottom: 2px solid #d1e7dd;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+    }
+
+    p, li {
+      line-height: 1.8;
+      color: #333;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+    .profile-img {
+      width: 150px;
+      border-radius: 50%;
+      display: block;
+      margin: 20px auto;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input, textarea {
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #b4ae7b;
+      font-size: 16px;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    button {
+      background-color: #3aa36b;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background-color: #338e5c;
+    }
+
+    .card-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  padding: 15px;
+  width: 300px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  color: #333;
+  margin: 10px 0;
+}
+
+.card p {
+  font-size: 14px;
+  color: #555;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 10px;
+  background-color: #1cc88a;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.card a:hover {
+  background-color: #17a673;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+    .qr-box {
+      max-width: 600px;
+      margin: auto;
+      background: #fff;
+      padding: 20px 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    }
+
+    .qr-box h2 {
+      margin-top: 0;
+      color: #333;
+    }
+
+    .qr-box ul {
+      padding-left: 20px;
+      line-height: 1.6;
+    }
+
+    .qr-box li {
+      margin-bottom: 8px;
+    }
+
+    .qr-box img {
+      display: block;
+      margin: 15px auto;
+      max-width: 200px; /* biar nggak kegedean */
+      border-radius: 8px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #e2e2e2;
+      font-size: 14px;
+      color: #444;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+  <header id="home">
+    <h1>Selamat Datang di Web Saya</h1>
+  </header>
+
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="about-me.html">About Me</a>
+    <a href="about-school.html">About My School</a>
+    <a href="tutorial.html">Tutorial</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+<body>
+
+<section id="projects">
+      <h2>My Projects</h2>
+      <div class="card-container">
+        <div class="card">
+          <h3>Tutorial membuat QR code dengan website</h3>
+            <a href="https://www.instagram.com/reel/DN_9hohk-en2T1wdzC1O8Rwf0S0K7y7GcdW5Cw0/?igsh=NTc4MTIwNjQ2YQ==" target="_blank">Watch Video</a>
+          <p>How to Create a QR Code Online | Simple &
+
+Quick Tutorial
+
+This video shows how to create a QR code online using a free generator website. In just a few easy steps, you can generate a QR code for various purposes such as sharing links to websites, videos, documents, or social media.
+
+No extra apps are needed. Just visit the website, paste the desired link, and download your QR code. This method is perfect for school, business, promotion, or presentation needs.</p>
+        </div>
+    </section>
+
+    <section id="step">
+      <div class="qr-box">
+<h2>Steps:</h2>
+<ul>
+<li>1. Open the website gr-code-generator.com</li>
+<li>2. Choose the type of QR Code</li>
+<li>3. Enter your data </li>
+<li>4. Customize the design (if you want)
+<li>5. Click Download</li>
+</ul>
+<h2>Contoh QR Code: </h2>
+<img src="qr dil.jpg"
+alt="Contoh QR Code">
+</div>
+</section>
+
+</body>
+  <footer>
+    &copy; 2025 Fadhila Zahrani. All rights reserved.
+  </footer>
+
+</body>
